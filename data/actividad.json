@@ -1,0 +1,6 @@
+[
+    {"nombre":"Sedentario","factor":1.2},
+    {"nombre":"Ligera","factor":1.3},
+    {"nombre":"Moderada","factor":1.4},
+    {"nombre":"Intensa","factor":1.6}
+]

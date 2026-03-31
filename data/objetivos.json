@@ -1,0 +1,5 @@
+[
+    { "nombre": "Bajar de peso", "tipo": "deficit" },
+    { "nombre": "Mantener peso", "tipo": "mantenimiento" },
+    { "nombre": "Subir masa muscular", "tipo": "superavit" }
+]
